@@ -1,0 +1,226 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:polishchuk-ryan-2026-characteristic-two:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/LinearAlgebra/PolishchukRyanCharTwo.lean"
+      },
+      "lineage": "collected:polishchuk-ryan-2026-characteristic-two:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "polishchuk-ryan-2026-characteristic-two",
+      "scope": "in_scope",
+      "statement": "Suppose $\\operatorname{char}k=2$. The subspaces $A_\\ell$ indexed by\nlines form a single orbit of dimension-$q^2$ subspaces, with\n$d(A_\\ell,A_m)=q$ for $\\ell\\ne m$. For any line $\\ell$, the invariant\nsubspaces $W$ with $d(W,A_\\ell)\\le q$ are precisely $0$ and $C$.\nBoth satisfy $d(A_\\ell,W)=q^2$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A sharp asymptotic for Polishchuk and Ryan's characteristic-two problem extending Ryan's quadratic bound",
+      "toolchain": null,
+      "version": 2,
+      "work": "polishchuk-ryan-2026-characteristic-two"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:polishchuk-ryan-2026-characteristic-two:2:s2",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/LinearAlgebra/PolishchukRyanCharTwo.lean"
+      },
+      "lineage": "collected:polishchuk-ryan-2026-characteristic-two:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "polishchuk-ryan-2026-characteristic-two",
+      "scope": "in_scope",
+      "statement": "In characteristic two, any invariant subspace $W$ containing a\nnonconstant function contains $e_x-e_y$ for all $x,y\\in P$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A sharp asymptotic for Polishchuk and Ryan's characteristic-two problem extending Ryan's quadratic bound",
+      "toolchain": null,
+      "version": 2,
+      "work": "polishchuk-ryan-2026-characteristic-two"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:polishchuk-ryan-2026-characteristic-two:2:s3",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/LinearAlgebra/PolishchukRyanCharTwo.lean"
+      },
+      "lineage": "collected:polishchuk-ryan-2026-characteristic-two:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "polishchuk-ryan-2026-characteristic-two",
+      "scope": "in_scope",
+      "statement": "Suppose $q$ is even and $\\operatorname{char}k=2$. Let $W$ be the span of\nthe differences $\\mathbf 1_m-\\mathbf 1_n$ of line indicators. Then $W$\nis invariant and, for every line $\\ell$,\n\\[\n d(W,A_\\ell)=q,\\qquad d(A_\\ell,W)\\le q^2-(q-1).\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A sharp asymptotic for Polishchuk and Ryan's characteristic-two problem extending Ryan's quadratic bound",
+      "toolchain": null,
+      "version": 2,
+      "work": "polishchuk-ryan-2026-characteristic-two"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:polishchuk-ryan-2026-characteristic-two:2:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/LinearAlgebra/PolishchukRyanCharTwo.lean"
+      },
+      "lineage": "collected:polishchuk-ryan-2026-characteristic-two:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "polishchuk-ryan-2026-characteristic-two",
+      "scope": "in_scope",
+      "statement": "Over any division ring and for any prime power $q$, the only invariant\nfinite sum of nonempty finite intersections of the $A_\\ell$ with\n$d(W,A_\\ell)\\le q$ is zero. Its reverse distance is $q^2$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A sharp asymptotic for Polishchuk and Ryan's characteristic-two problem extending Ryan's quadratic bound",
+      "toolchain": null,
+      "version": 2,
+      "work": "polishchuk-ryan-2026-characteristic-two"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:polishchuk-ryan-2026-characteristic-two:2:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/LinearAlgebra/PolishchukRyanCharTwo.lean"
+      },
+      "lineage": "collected:polishchuk-ryan-2026-characteristic-two:s5",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "polishchuk-ryan-2026-characteristic-two",
+      "scope": "in_scope",
+      "statement": "For each odd prime power $q$ and each integer $q\\le r<q^2+q$,\n\\[\n B_k(r)\\ge q^2+q-r.\n\\]\nIn particular $B_k(q)\\ge q^2$, so no affine-linear bound suffices.\nMoreover $B_k(r)/r^2\\to 1$ as $r\\to\\infty$ through the integers.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A sharp asymptotic for Polishchuk and Ryan's characteristic-two problem extending Ryan's quadratic bound",
+      "toolchain": null,
+      "version": 2,
+      "work": "polishchuk-ryan-2026-characteristic-two"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s6",
+      "contributor": null,
+      "identity": "collected:polishchuk-ryan-2026-characteristic-two:2:s6",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/LinearAlgebra/PolishchukRyanCharTwo.lean"
+      },
+      "lineage": "collected:polishchuk-ryan-2026-characteristic-two:s6",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "polishchuk-ryan-2026-characteristic-two",
+      "scope": "in_scope",
+      "statement": "For the finite-sum condition of Corollary~\\ref{restricted} the lower\nbound $q^2+q-r$ holds over every division ring for every prime power\n$q$ and $q\\le r<q^2+q$. For unrestricted invariant subspaces the\nlimit in Corollary~\\ref{cor:all} holds over every division ring.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "A sharp asymptotic for Polishchuk and Ryan's characteristic-two problem extending Ryan's quadratic bound",
+      "toolchain": null,
+      "version": 2,
+      "work": "polishchuk-ryan-2026-characteristic-two"
+    }
+  ]
+}

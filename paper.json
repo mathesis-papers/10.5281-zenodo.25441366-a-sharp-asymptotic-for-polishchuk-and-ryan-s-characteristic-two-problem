@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 78121,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "b7929d12c997c38bf7a58f0ed08b3610260ee6d4e706dbe108294ec02a0106a2",
+      "sha256": "b7929d12c997c38bf7a58f0ed08b3610260ee6d4e706dbe108294ec02a0106a2"
+    },
+    "source": {
+      "bytes": 7337,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "ad13715b4dba2d6e182cba3250867d9c8f1cc63ce48b98f6d53a1c9ae072d597",
+      "sha256": "ad13715b4dba2d6e182cba3250867d9c8f1cc63ce48b98f6d53a1c9ae072d597"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "For the characteristic-two case left open by Polishchuk and Ryan (arXiv:2612.00906v1, §1, p. 3, item (3), first bullet), we extend Ryan's quadratic bound (December 2026, §3.2, pp. 5–6) by summing affine dilations on a projective plane. Over every division ring of characteristic two, a single orbit at directed distance q forces reverse distance q² under the forward constraint for every odd prime power q. Enlarging a line gives the asymptotically optimal bound (1+o(1))r² for unrestricted invariant subspaces at all integer radii r. For finite sums of intersections, the lower example works for even prime powers as well.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/LinearAlgebra/PolishchukRyanCharTwo.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 78121,
+      "sha256": "b7929d12c997c38bf7a58f0ed08b3610260ee6d4e706dbe108294ec02a0106a2",
+      "url": "/api/v1/collected-papers/polishchuk-ryan-2026-characteristic-two/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-20T06:40:09.253648729Z",
+    "record": "polishchuk-ryan-2026-characteristic-two",
+    "repository_name": "10.5281-zenodo.25441366-a-sharp-asymptotic-for-polishchuk-and-ryan-s-characteristic-two-problem",
+    "source": {
+      "bytes": 7337,
+      "sha256": "ad13715b4dba2d6e182cba3250867d9c8f1cc63ce48b98f6d53a1c9ae072d597",
+      "url": "/api/v1/collected-papers/polishchuk-ryan-2026-characteristic-two/files/source?version=2"
+    },
+    "title": "A sharp asymptotic for Polishchuk and Ryan's characteristic-two problem extending Ryan's quadratic bound",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-20T06:40:09.253648729Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "polishchuk-ryan-2026-characteristic-two"
+  }
+}

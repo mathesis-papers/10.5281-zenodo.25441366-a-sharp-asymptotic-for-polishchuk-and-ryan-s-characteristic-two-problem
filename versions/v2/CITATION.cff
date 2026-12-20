@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "A sharp asymptotic for Polishchuk and Ryan's characteristic-two problem extending Ryan's quadratic bound"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-20"
+version: "2"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/polishchuk-ryan-2026-characteristic-two?version=2"
+license: "CC-BY-4.0"

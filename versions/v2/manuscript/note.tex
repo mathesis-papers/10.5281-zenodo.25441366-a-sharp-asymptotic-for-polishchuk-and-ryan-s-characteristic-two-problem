@@ -1,0 +1,281 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={A sharp asymptotic for Polishchuk and Ryan's characteristic-two problem extending Ryan's quadratic bound},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Almost invariant subspaces, CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{A sharp asymptotic for Polishchuk and Ryan's\\
+characteristic-two problem extending\\ Ryan's quadratic bound}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For the characteristic-two case left open by Polishchuk and Ryan
+(arXiv:2612.00906v1, \S1, p.~3, item~(3), first bullet), we extend
+Ryan's quadratic bound (December 2026, \S3.2, pp.~5--6) by summing
+affine dilations on a projective plane.
+Over every division ring of characteristic two, a single orbit at
+directed distance $q$ forces reverse distance $q^2$ under the forward
+constraint for every odd prime power $q$. Enlarging a line gives the
+asymptotically optimal bound $(1+o(1))r^2$ for unrestricted invariant
+subspaces at all integer radii $r$. For finite sums of intersections,
+the lower example works for even prime powers as well.
+\end{abstract}
+
+\section{The one-sided problem}
+
+Let $k$ be a division ring and write $d(A,B)=\dim_k(A/(A\cap B))$
+for subspaces of a left $k$-vector space $V$. How well can a subspace
+$A$ with $d(A,gA)\le r$ for all $g$ in a finite group acting linearly
+on $V$ be approximated by an invariant $W$? If we insist on $d(W,A)\le r$,
+we show that the optimal uniform bound for $d(A,W)$ is asymptotic
+to $r^2$ in characteristic two. Both distances are unchanged on
+replacing $A$ by $gA$, since $gW=W$.
+
+Kazhdan and Polishchuk \cite[Theorem~A and the paragraph following it,
+p.~1]{kp} conjectured a polynomial, possibly linear, bound in the reverse
+direction for fields, with $W$ a finite sum of finite intersections of
+family members. Polishchuk and Ryan proved polynomial bounds in this
+form and gave the upper bound $r(r+1)$ when $W$ is subject only to
+invariance and the forward constraint \cite[Theorems~5.2 and~5.3, pp.~11--12]{pr}.
+Their projective plane example \cite[Theorem~6.1, p.~14]{pr} uses
+coordinate sign changes to force every invariant subspace to be a
+coordinate subspace. In characteristic two those changes act trivially.
+Ryan \cite[\S3.2, pp.~5--6]{ryan} uses two coordinates at each point and
+independent $\mathrm{GL}_2(\mathbb F_2)$ actions. For every prime power $t$
+he forces reverse distance $2t^2=r^2/2$ at $r=2t$, answering the question
+of quadratic growth. We obtain coefficient one using one coordinate
+per point and permutations alone.
+
+Let $q$ be an odd prime power, $P$ the points of the projective plane
+over $\mathbb F_q$, and $G=\mathrm{GL}_3(\mathbb F_q)$. Take $V=k^P$ with
+$(gf)(x)=f(g^{-1}x)$. For $X\subseteq P$ put
+$A_X=\{f\in V:f|_X=0\}$. Write $e_x$ for the indicator of $x$
+and $C$ for the line of constant functions.
+
+\begin{theorem}\label{thm:main}
+Suppose $\operatorname{char}k=2$. The subspaces $A_\ell$ indexed by
+lines form a single orbit of dimension-$q^2$ subspaces, with
+$d(A_\ell,A_m)=q$ for $\ell\ne m$. For any line $\ell$, the invariant
+subspaces $W$ with $d(W,A_\ell)\le q$ are precisely $0$ and $C$.
+Both satisfy $d(A_\ell,W)=q^2$.
+\end{theorem}
+
+\section{Extracting a coordinate difference}
+
+The group is transitive on lines and on ordered pairs of distinct
+points. Indeed, one can extend a basis of a two-dimensional subspace,
+or two independent point representatives, to a basis of $\mathbb F_q^3$.
+Counting nonzero vectors up to scalar gives $|P|=q^2+q+1$ and
+$|\ell|=q+1$. Distinct lines meet in a point since the corresponding
+two-dimensional spaces intersect in dimension one. As $gA_X=A_{gX}$
+and $A_X\cap A_Y=A_{X\cup Y}$, we have
+\[
+ \dim A_X=|P|-|X|,\qquad d(A_X,A_Y)=|Y\setminus X|.
+\]
+This proves the orbit and distance assertions.
+
+Over $\mathbb F_2$ the zero-sum subspace on these points is absolutely
+simple even for $\mathrm{PSL}_3(\mathbb F_q)$, by the result of Mortimer
+cited in Zarhin \cite[Lemma~3.16, p.~8]{z}. Here $|P|$ is odd, so the
+module denoted by $Q_P$ there is the zero-sum subspace itself. The
+following argument gives the needed inclusion directly over $k$.
+
+\begin{lemma}\label{lem:diff}
+In characteristic two, any invariant subspace $W$ containing a
+nonconstant function contains $e_x-e_y$ for all $x,y\in P$.
+\end{lemma}
+\begin{proof}
+Identify $\mathbb F_q^3$ with $E\oplus\mathbb F_q$ for
+$E=\mathbb F_{q^2}$. Write $z\in E$ for the point $[z:1]$.
+The transformations
+\[
+ T_b(z,t)=(z+tb,t),\qquad D_a(z,t)=(az,t)
+ \quad (b\in E,\ a\in E^\times)
+\]
+belong to $G$. Each translation fixes the line at infinity pointwise,
+and each dilation preserves it.
+
+By double transitivity we can choose $v\in W$ with $v(0)\ne v(1)$.
+Set $u=v-T_{-1}v$. Then $c=u(0)=v(0)-v(1)\ne0$,
+$u$ vanishes at infinity, and $\sum_{z\in E}u(z)=0$ since $T_{-1}$
+permutes the affine points. Consider
+\[
+ s=\sum_{a\in E^\times}D_a u\in W.
+\]
+It vanishes at infinity and $s(0)=(q^2-1)c=0$ since $q$ is odd.
+For $z\ne0$ in $E$, the arguments $a^{-1}z$ visit each nonzero
+element once. Hence
+\[
+ s(z)=\sum_{w\in E^\times}u(w)=-c=c.
+\]
+Left multiplication by $c^{-1}$ gives $h=\mathbf 1_{E\setminus\{0\}}\in W$.
+Now $T_1 h-h=e_0-e_1$, and double transitivity gives the assertion.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+For any nonempty proper $X\subset P$, restriction to $X$ on $W$ has
+kernel $W\cap A_X$, hence rank $d(W,A_X)$. If $W$ contains a
+nonconstant vector, choose $y\notin X$. By Lemma~\ref{lem:diff} the
+vectors $e_x-e_y$ for $x\in X$ restrict to a basis of $k^X$.
+Thus $d(W,A_X)=|X|$. Taking $X=\ell$ excludes this case.
+Each subspace of $C$ is invariant, has restriction rank at most one
+and meets $A_\ell$ trivially. This gives both the list and the reverse distance.
+\end{proof}
+
+\section{What changes for even orders?}
+
+Ryan observed the failure of the binary permutation example at $q=2$
+\cite[Remark B1, final paragraph]{b1}. The following argument applies to
+every even prime power, with the same definitions of $P,G,V,A_X$.
+
+\begin{proposition}\label{even}
+Suppose $q$ is even and $\operatorname{char}k=2$. Let $W$ be the span of
+the differences $\mathbf 1_m-\mathbf 1_n$ of line indicators. Then $W$
+is invariant and, for every line $\ell$,
+\[
+ d(W,A_\ell)=q,\qquad d(A_\ell,W)\le q^2-(q-1).
+\]
+\end{proposition}
+\begin{proof}
+The group permutes the generators. Every line meets $\ell$ in an odd
+number of points, either one or $q+1$. The restrictions of the generators
+therefore have sum zero. Taking two lines other than $\ell$ through
+distinct prescribed points of $\ell$ gives every coordinate difference
+on $\ell$, proving equality of the restriction rank with $q$.
+The $q$ lines through one fixed point of $\ell$ other than $\ell$ itself
+have disjoint nonempty parts off $\ell$. Subtracting one of their
+indicators from the others gives $q-1$ independent elements of
+$W\cap A_\ell$, proving the bound.
+\end{proof}
+
+\begin{corollary}\label{restricted}
+Over any division ring and for any prime power $q$, the only invariant
+finite sum of nonempty finite intersections of the $A_\ell$ with
+$d(W,A_\ell)\le q$ is zero. Its reverse distance is $q^2$.
+\end{corollary}
+\begin{proof}
+Sums and intersections of coordinate subspaces are coordinate subspaces.
+Transitivity on points leaves just $0$ and $V$ invariant among them.
+The whole space has restriction rank $q+1$, and intersecting all the
+members gives zero.
+\end{proof}
+
+\section{Bounds at intermediate radii}
+
+Fix $k$ of characteristic two. Let $B_k(r)$ be the least integer $b$
+such that for every finite group acting linearly on a finite-dimensional
+$k$-space and every $A$ with $d(A,gA)\le r$ for all $g$, some invariant
+$W$ satisfies $d(W,A)\le r$ and $d(A,W)\le b$. Apply
+\cite[Theorem~5.2]{pr} to the orbit in the subspace lattice.
+Its pairwise distances are at most $r$ by transport under $g^{-1}$,
+and the group preserves the orbit. Hence $B_k(r)\le r(r+1)$.
+
+\begin{corollary}\label{cor:all}
+For each odd prime power $q$ and each integer $q\le r<q^2+q$,
+\[
+ B_k(r)\ge q^2+q-r.
+\]
+In particular $B_k(q)\ge q^2$, so no affine-linear bound suffices.
+Moreover $B_k(r)/r^2\to 1$ as $r\to\infty$ through the integers.
+\end{corollary}
+\begin{proof}
+Add $r-q$ points off a line to obtain a proper set $X$ of size $r+1$.
+Since any two lines meet, $X$ meets every $gX$, so
+$d(A_X,gA_X)=|gX\setminus X|\le r$. The restriction argument forces
+every admissible $W$ into $C$. Thus $d(A_X,W)=|P|-|X|=q^2+q-r$.
+In particular $q=3^n$ for $n\ge1$ rules out affine-linear growth.
+
+For large $r$ put $x=r(1-1/\log^2 r)$, with natural logarithms.
+Then $x\ge396\,738$ and $\log x\ge(\log r)/2$ for all sufficiently
+large $r$. Dusart \cite[Proposition~6.8, p.~8]{d} gives a prime $q$ with
+\[
+ x<q\le x\left(1+\frac{1}{25\log^2 x}\right)
+ \le r\left(1-\frac{1}{\log^2 r}\right)
+       \left(1+\frac{4}{25\log^2 r}\right)<r.
+\]
+Thus $q/r\to1$, so eventually $q$ is odd and $r<q^2+q$.
+Dividing the lower and upper bounds by $r^2$ proves the limit.
+\end{proof}
+
+\begin{corollary}\label{finite}
+For the finite-sum condition of Corollary~\ref{restricted} the lower
+bound $q^2+q-r$ holds over every division ring for every prime power
+$q$ and $q\le r<q^2+q$. For unrestricted invariant subspaces the
+limit in Corollary~\ref{cor:all} holds over every division ring.
+\end{corollary}
+\begin{proof}
+Use the same $X$ and the orbit of $A_X$. The coordinate argument still
+applies since $|X|=r+1$ and the translates cover $P$.
+In characteristic different from two enlarge the acting group by all
+coordinate sign changes, as in \cite[Theorem~6.1]{pr}. They preserve each
+orbit member. Subtracting the image of a vector under a single sign
+change isolates twice that coordinate. Thus any invariant subspace is
+coordinate, and the same bounds and prime interval give the limit.
+\end{proof}
+
+For general families the gap between this quadratic lower bound and
+$O(r^2\log(r+1))$ for finite sums of finite intersections
+\cite[Theorem~5.3]{pr} remains. The one-sided constraint is essential
+here. Bounds for total distance concern a different optimization.
+
+\paragraph{Formal statements.}
+In \href{https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/LinearAlgebra/PolishchukRyanCharTwo.lean}{\texttt{PolishchukRyanCharTwo.lean}},
+the namespace \texttt{PolishchukRyan} gives three results.
+\begin{itemize}
+\item \texttt{charTwo\_one\_sided\_lower\_bound} gives the existence of the
+orbit and the forced reverse distance in Theorem~\ref{thm:main}.
+\item \texttt{charTwo\_one\_sided\_bound\_ge\_sq} gives $f(q)\ge q^2$ for
+any uniform natural-valued bound $f$ and each odd prime power $q$.
+\item \texttt{charTwo\_one\_sided\_not\_affine\_linear} excludes
+$f(r)=ar+b$ with $a,b\in\mathbb N$.
+\end{itemize}
+Its auxiliary results \texttt{contains\_differences} and
+\texttt{distance\_of\_differences} give the difference and restriction
+steps. The exact list of admissible spaces, Proposition~\ref{even}
+and the corollaries beyond the indicated bounds have written proofs.
+The accompanying binary calculation checks Theorem~\ref{thm:main}
+for $q=3$ over $\mathbb F_2$.
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{d} P. Dusart, \emph{Estimates of some functions over primes
+without R.H.}, \href{https://arxiv.org/abs/1002.0442v1}{arXiv:1002.0442v1} (2010).
+\bibitem{kp} D. Kazhdan and A. Polishchuk, \emph{Almost invariant subspaces
+and operators}, \href{https://arxiv.org/abs/2107.08085v1}{arXiv:2107.08085v1} (2021).
+\bibitem{pr} A. Polishchuk and J. Ryan, \emph{Almost invariant elements
+in modular lattices and subspaces},
+\href{https://arxiv.org/abs/2612.00906v1}{arXiv:2612.00906v1} (2026).
+\bibitem{b1} J. Ryan, \href{https://github.com/jackryan225/almost-invariant-subspaces/blob/0c127b8328bbb5cf8d46bcf3610044418b0bdf51/REMARKS.md}{\emph{Remark B1}}, in the remarks on almost invariant subspaces (November 2026).
+\bibitem{ryan} J. Ryan,
+\href{https://github.com/jackryan225/almost-invariant-subspaces/blob/0c127b8328bbb5cf8d46bcf3610044418b0bdf51/docs/NOTE.pdf}{\emph{Theorem A with a polynomial bound: the main lemma, the constant
+$K_r$, quadratic lower bounds, and formula (3)}} (December 2026).
+In \href{https://github.com/jackryan225/almost-invariant-subspaces/blob/9571f9560a3e756b123fd3e8af8bef53d3f15890/KPLower/Char2LowerBound.lean}{\texttt{Char2LowerBound.lean}},
+\texttt{KPB1.kp\_one\_sided\_lower\_bound\_char2} gives the
+two-coordinate example at $r=2t$.
+\bibitem{z} Y. G. Zarhin, \emph{Hyperelliptic Jacobians without complex
+multiplication, doubly transitive permutation groups and projective
+representations}, \href{https://arxiv.org/abs/math/0201185v1}{arXiv:math/0201185v1} (2002).
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
