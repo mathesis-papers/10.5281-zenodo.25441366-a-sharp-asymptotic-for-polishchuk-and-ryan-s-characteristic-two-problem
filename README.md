@@ -5,13 +5,15 @@
 For the characteristic-two case left open by Polishchuk and Ryan (arXiv:2612.00906v1, §1, p. 3, item (3), first bullet), we extend Ryan's quadratic bound (December 2026, §3.2, pp. 5–6) by summing affine dilations on a projective plane. Over every division ring of characteristic two, a single orbit at directed distance q forces reverse distance q² under the forward constraint for every odd prime power q. Enlarging a line gives the asymptotically optimal bound (1+o(1))r² for unrestricted invariant subspaces at all integer radii r. For finite sums of intersections, the lower example works for even prime powers as well.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25441367](https://doi.org/10.5281/zenodo.25441367)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25441366](https://doi.org/10.5281/zenodo.25441366)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [polishchuk-ryan-2026-characteristic-two](https://mathesis-omega-research.apps.chrono-ai.fun/papers/polishchuk-ryan-2026-characteristic-two?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). A sharp asymptotic for Polishchuk and Ryan's characteristic-two problem extending Ryan's quadratic bound. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/polishchuk-ryan-2026-characteristic-two?version=2
+Haobo Ma, Wenlin Zhang (2026). A sharp asymptotic for Polishchuk and Ryan's characteristic-two problem extending Ryan's quadratic bound. Mathesis, version 2. https://doi.org/10.5281/zenodo.25441367
 
 ## Statement progress
 
